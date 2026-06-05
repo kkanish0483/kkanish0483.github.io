@@ -53,12 +53,12 @@ BrightWave Portfolio is a static website designed as a portfolio landing page fo
    - Save the settings.
 4. Access the live website URL:
    ```text
-   https://<username>.github.io
+   [(https://kkanish0483.github.io/)
    ```
 
 ## Live Demo
 
-View the live demo at: `https://<username>.github.io`
+View the live demo at: `https://kkanish0483.github.io/`
 
 ---
 
