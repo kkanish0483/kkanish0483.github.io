@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightWave Portfolio</title>
+  <meta name="description" content="A polished portfolio website showcasing project work, services, and a contact form." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">BrightWave</a>
+      <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Professional design for modern brands</p>
+          <h1>Build compelling digital experiences that connect.</h1>
+          <p class="hero-text">Specializing in responsive interfaces, clean visuals, and smooth interactions for websites and digital products.</p>
+          <div class="hero-actions">
+            <a class="button primary-button" href="#contact">Work With Me</a>
+            <a class="button secondary-button" href="#portfolio">View Portfolio</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <div class="hero-card">
+            <span class="card-tag">Featured Project</span>
+            <h2>Brand redesign for a growth-focused startup</h2>
+            <p>Crafted a polished digital identity with a clear visual system, intuitive layout and fast user flow.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container section-heading">
+        <span>About</span>
+        <h2>Design with clarity, strategy, and purpose.</h2>
+      </div>
+      <div class="container about-grid">
+        <div>
+          <p>BrightWave is a professional portfolio website showcasing modern UX design, responsive development, and polished digital storytelling. The site was built with semantic HTML, clean CSS, and subtle JavaScript interactions for a seamless experience.</p>
+          <p>Each section is optimized for accessibility, clear navigation, and mobile-first performance. The layout adapts gracefully across devices using Flexbox and CSS Grid.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <h3>10+</h3>
+            <p>Projects completed</p>
+          </div>
+          <div class="stat-card">
+            <h3>100%</h3>
+            <p>Responsive design</p>
+          </div>
+          <div class="stat-card">
+            <h3>5+</h3>
+            <p>Service categories</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container section-heading">
+        <span>Services</span>
+        <h2>Solutions built for growth and usability.</h2>
+      </div>
+      <div class="container service-grid">
+        <article class="service-card">
+          <h3>Web Design</h3>
+          <p>Clean layouts, strong visual hierarchy, and user-centered experiences for every screen size.</p>
+        </article>
+        <article class="service-card">
+          <h3>UX Strategy</h3>
+          <p>Research-backed design decisions that simplify interactions and improve conversion paths.</p>
+        </article>
+        <article class="service-card">
+          <h3>Brand Identity</h3>
+          <p>Consistent visual systems and messaging that strengthen recognition and trust.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <div class="container section-heading">
+        <span>Portfolio</span>
+        <h2>Selected work that demonstrates quality and craft.</h2>
+      </div>
+      <div class="container portfolio-grid">
+        <article class="portfolio-card">
+          <div class="portfolio-image project-1"></div>
+          <div class="portfolio-content">
+            <h3>Marketing Landing Page</h3>
+            <p>A clean, conversion-focused landing page designed for a digital campaign launch.</p>
+          </div>
+        </article>
+        <article class="portfolio-card">
+          <div class="portfolio-image project-2"></div>
+          <div class="portfolio-content">
+            <h3>Dashboard Interface</h3>
+            <p>An intuitive dashboard layout that improves data visibility and usability.</p>
+          </div>
+        </article>
+        <article class="portfolio-card">
+          <div class="portfolio-image project-3"></div>
+          <div class="portfolio-content">
+            <h3>Service Showcase</h3>
+            <p>A polished portfolio section built to present offerings with clarity and style.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container section-heading">
+        <span>Contact</span>
+        <h2>Ready to start your next project?</h2>
+      </div>
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h3>Let’s connect</h3>
+          <p>Share details about your project goals and I’ll respond with a tailored plan. The contact form is built with front-end validation and clear messaging.</p>
+          <ul class="contact-meta">
+            <li><strong>Email:</strong> hello@brightwave.com</li>
+            <li><strong>Location:</strong> Remote / Worldwide</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name" />
+            <span class="form-error" id="name-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com" />
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your goals"></textarea>
+            <span class="form-error" id="message-error"></span>
+          </div>
+          <button type="submit" class="button primary-button">Send Message</button>
+          <p class="form-note" id="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 BrightWave. Designed for modern brand experiences.</p>
+      <div class="social-links" aria-label="Social links">
+        <a href="#" aria-label="Visit LinkedIn profile">LinkedIn</a>
+        <a href="#" aria-label="Visit Twitter profile">Twitter</a>
+        <a href="#" aria-label="Visit GitHub profile">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
